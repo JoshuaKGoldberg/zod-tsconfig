@@ -32,6 +32,7 @@ export const CompilerOptionsSchema = z
 		baseUrl: z.string(),
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		charset: z.string(),
 
 		checkJs: z.boolean(),
@@ -89,6 +90,7 @@ export const CompilerOptionsSchema = z
 		jsx: JsxEmitSchema,
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		keyofStringsOnly: z.boolean(),
 
 		lib: z.array(z.string()),
@@ -130,6 +132,7 @@ export const CompilerOptionsSchema = z
 		noImplicitThis: z.boolean(),
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		noStrictGenericChecks: z.boolean(),
 
 		noUnusedLocals: z.boolean(),
@@ -137,6 +140,7 @@ export const CompilerOptionsSchema = z
 		noUnusedParameters: z.boolean(),
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		assumeChangesOnlyAffectDirectDependencies: z.boolean(),
 
 		noImplicitUseStrict: z.boolean(),
@@ -150,6 +154,7 @@ export const CompilerOptionsSchema = z
 		noUncheckedIndexedAccess: z.boolean(),
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		noImplicitOverride: z.boolean(),
 
 		out: z.string(),
@@ -167,6 +172,7 @@ export const CompilerOptionsSchema = z
 		preserveSymlinks: z.boolean(),
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		composite: z.boolean(),
 
 		incremental: z.boolean(),
@@ -220,9 +226,11 @@ export const CompilerOptionsSchema = z
 		tsBuildInfoFile: z.string(),
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		suppressExcessPropertyErrors: z.boolean(),
 
 		/** @deprecated */
+		// eslint-disable-next-line @typescript-eslint/no-deprecated -- TSConfig still allows this deprecated option
 		noUncheckedSideEffectImports: z.boolean(),
 
 		resolveJsonModule: z.boolean(),
